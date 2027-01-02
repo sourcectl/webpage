@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
 	/* Breakpoints — only sm/md/lg/xl; xl is custom (1140px instead of default 1280px) */
@@ -9,7 +9,7 @@
 	--breakpoint-xl: 1140px;
 
 	/* Brand colors */
-	--color-sourcectl-orange: #F56739;
+	--color-sourcectl-orange: #f56739;
 	--color-sourcectl-gray: #666666;
 
 	/* blueGray palette (identical to Tailwind's slate, kept as blueGray to match template classes) */
@@ -33,11 +33,11 @@
 	--spacing-192: 48rem;
 
 	/* Font families */
-	--font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-	--font-heading: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-	--font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-	--font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
-	--font-mono: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	--font-body: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+	--font-heading: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+	--font-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+	--font-serif: Georgia, Cambria, 'Times New Roman', Times, serif;
+	--font-mono: Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 
 	/* Border radius — project uses rounded (bare) as 6px */
 	--radius: 6px;
